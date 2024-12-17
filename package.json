@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "start": "node app.js",
-    "dev": "nodemon ./bin/www"
+    "start": "node init && node app.js",
+    "dev": "node init && nodemon ./bin/www"
   },
   "dependencies": {
     "@sendgrid/mail": "^8.1.3",
